@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+
+slack:
+  client-id: "10466730308134.10453355258727"
+  client-secret: "0c7f6f139781f124f8bb92e9ced36b4d"
+  redirect-uri: "https://unreclusive-jennie-pipier.ngrok-free.dev/slack/callback"
+  bot-token: "xoxb-10466730308134-10466675815430-RY6e4Sd2OU4xKKFD5hXwQo5L"
